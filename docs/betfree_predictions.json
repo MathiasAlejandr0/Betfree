@@ -1,20 +1,20 @@
 {
   "schema": "betfree.pages_predictions.v2",
-  "generated_at_utc": "2026-11-19T21:22:38.469757+00:00",
+  "generated_at_utc": "2026-11-24T00:45:57.871943+00:00",
   "db_path_hint": "betfree.db",
   "items": [
     {
-      "event_id": 401841308,
-      "local_date_iso": "2026-11-19",
+      "event_id": 401841320,
+      "local_date_iso": "2026-11-24",
       "slug": "bra.1",
-      "home_team": "Vasco da Gama",
-      "away_team": "Internacional",
+      "home_team": "Santos",
+      "away_team": "Grêmio",
       "p_home": 0.3975,
       "p_draw": 0.2536,
       "p_away": 0.3489,
       "used_ml": false,
       "blend_ml_w": 0.0,
-      "ts_utc": "2026-11-19 21:22:38",
+      "ts_utc": "2026-11-24 00:45:57",
       "team_stats": {
         "schema": "betfree.pages_team_stats.v1",
         "recent_matches": 5,
@@ -23,71 +23,14 @@
           "n_matches": 0,
           "gf_avg": null,
           "ga_avg": null,
-          "name": "Vasco da Gama"
+          "name": "Santos"
         },
         "away": {
-          "n_matches": 0,
-          "gf_avg": null,
-          "ga_avg": null,
-          "name": "Internacional"
-        },
-        "match_model_estimate": {
-          "label_es": "Heurística del modelo para este encuentro",
-          "p_home": 0.3975,
-          "p_draw": 0.2536,
-          "p_away": 0.3489,
-          "x_goals_home": 1.442,
-          "x_goals_away": 1.335,
-          "yellow_cards_home": 2.1,
-          "yellow_cards_away": 1.95,
-          "yellow_cards_total": 4.05,
-          "corners_home": 4.8,
-          "corners_away": 4.7,
-          "corners_total": 9.5
-        },
-        "h2h": {
-          "schema": "betfree.pages_h2h.v1",
-          "meetings": 0,
-          "competition_filter": null,
-          "record_wdl_home": {
-            "w": 0,
-            "d": 0,
-            "l": 0
-          },
-          "avg_total_goals": null,
-          "recent": [],
-          "note_es": "Sin enfrentamientos previos en este CSV."
-        }
-      }
-    },
-    {
-      "event_id": 401841312,
-      "local_date_iso": "2026-11-19",
-      "slug": "bra.1",
-      "home_team": "Grêmio",
-      "away_team": "Bahia",
-      "p_home": 0.3975,
-      "p_draw": 0.2536,
-      "p_away": 0.3489,
-      "used_ml": false,
-      "blend_ml_w": 0.0,
-      "ts_utc": "2026-11-19 21:22:38",
-      "team_stats": {
-        "schema": "betfree.pages_team_stats.v1",
-        "recent_matches": 5,
-        "hist_competition_hint": null,
-        "home": {
           "n_matches": 0,
           "gf_avg": null,
           "ga_avg": null,
           "name": "Grêmio"
         },
-        "away": {
-          "n_matches": 0,
-          "gf_avg": null,
-          "ga_avg": null,
-          "name": "Bahia"
-        },
         "match_model_estimate": {
           "label_es": "Heurística del modelo para este encuentro",
           "p_home": 0.3975,
@@ -118,17 +61,17 @@
       }
     },
     {
-      "event_id": 401841316,
-      "local_date_iso": "2026-11-19",
+      "event_id": 401841335,
+      "local_date_iso": "2026-11-24",
       "slug": "bra.1",
-      "home_team": "Corinthians",
-      "away_team": "Botafogo",
+      "home_team": "Chapecoense",
+      "away_team": "Palmeiras",
       "p_home": 0.3975,
       "p_draw": 0.2536,
       "p_away": 0.3489,
       "used_ml": false,
       "blend_ml_w": 0.0,
-      "ts_utc": "2026-11-19 21:22:38",
+      "ts_utc": "2026-11-24 00:45:57",
       "team_stats": {
         "schema": "betfree.pages_team_stats.v1",
         "recent_matches": 5,
@@ -137,13 +80,13 @@
           "n_matches": 0,
           "gf_avg": null,
           "ga_avg": null,
-          "name": "Corinthians"
+          "name": "Chapecoense"
         },
         "away": {
           "n_matches": 0,
           "gf_avg": null,
           "ga_avg": null,
-          "name": "Botafogo"
+          "name": "Palmeiras"
         },
         "match_model_estimate": {
           "label_es": "Heurística del modelo para este encuentro",
@@ -175,17 +118,131 @@
       }
     },
     {
-      "event_id": 401841317,
-      "local_date_iso": "2026-11-19",
-      "slug": "bra.1",
-      "home_team": "Vitória",
-      "away_team": "Red Bull Bragantino",
+      "event_id": 401878345,
+      "local_date_iso": "2026-11-24",
+      "slug": "sco.1",
+      "home_team": "Rangers",
+      "away_team": "Aberdeen",
       "p_home": 0.3975,
       "p_draw": 0.2536,
       "p_away": 0.3489,
       "used_ml": false,
       "blend_ml_w": 0.0,
-      "ts_utc": "2026-11-19 21:22:38",
+      "ts_utc": "2026-11-24 00:45:57",
+      "team_stats": {
+        "schema": "betfree.pages_team_stats.v1",
+        "recent_matches": 5,
+        "hist_competition_hint": "SC0",
+        "home": {
+          "n_matches": 0,
+          "gf_avg": null,
+          "ga_avg": null,
+          "name": "Rangers"
+        },
+        "away": {
+          "n_matches": 0,
+          "gf_avg": null,
+          "ga_avg": null,
+          "name": "Aberdeen"
+        },
+        "match_model_estimate": {
+          "label_es": "Heurística del modelo para este encuentro",
+          "p_home": 0.3975,
+          "p_draw": 0.2536,
+          "p_away": 0.3489,
+          "x_goals_home": 1.442,
+          "x_goals_away": 1.335,
+          "yellow_cards_home": 2.1,
+          "yellow_cards_away": 1.95,
+          "yellow_cards_total": 4.05,
+          "corners_home": 4.8,
+          "corners_away": 4.7,
+          "corners_total": 9.5
+        },
+        "h2h": {
+          "schema": "betfree.pages_h2h.v1",
+          "meetings": 0,
+          "competition_filter": null,
+          "record_wdl_home": {
+            "w": 0,
+            "d": 0,
+            "l": 0
+          },
+          "avg_total_goals": null,
+          "recent": [],
+          "note_es": "Sin enfrentamientos previos en este CSV (competición SC0)."
+        }
+      }
+    },
+    {
+      "event_id": 401878348,
+      "local_date_iso": "2026-11-24",
+      "slug": "sco.1",
+      "home_team": "Hibernian",
+      "away_team": "Dundee",
+      "p_home": 0.3975,
+      "p_draw": 0.2536,
+      "p_away": 0.3489,
+      "used_ml": false,
+      "blend_ml_w": 0.0,
+      "ts_utc": "2026-11-24 00:45:57",
+      "team_stats": {
+        "schema": "betfree.pages_team_stats.v1",
+        "recent_matches": 5,
+        "hist_competition_hint": "SC0",
+        "home": {
+          "n_matches": 0,
+          "gf_avg": null,
+          "ga_avg": null,
+          "name": "Hibernian"
+        },
+        "away": {
+          "n_matches": 0,
+          "gf_avg": null,
+          "ga_avg": null,
+          "name": "Dundee"
+        },
+        "match_model_estimate": {
+          "label_es": "Heurística del modelo para este encuentro",
+          "p_home": 0.3975,
+          "p_draw": 0.2536,
+          "p_away": 0.3489,
+          "x_goals_home": 1.442,
+          "x_goals_away": 1.335,
+          "yellow_cards_home": 2.1,
+          "yellow_cards_away": 1.95,
+          "yellow_cards_total": 4.05,
+          "corners_home": 4.8,
+          "corners_away": 4.7,
+          "corners_total": 9.5
+        },
+        "h2h": {
+          "schema": "betfree.pages_h2h.v1",
+          "meetings": 0,
+          "competition_filter": null,
+          "record_wdl_home": {
+            "w": 0,
+            "d": 0,
+            "l": 0
+          },
+          "avg_total_goals": null,
+          "recent": [],
+          "note_es": "Sin enfrentamientos previos en este CSV (competición SC0)."
+        }
+      }
+    },
+    {
+      "event_id": 401915294,
+      "local_date_iso": "2026-11-24",
+      "slug": "uefa.champions",
+      "home_team": "Feyenoord Rotterdam",
+      "away_team": "FC Porto",
+      "p_home": 0.3975,
+      "p_draw": 0.2536,
+      "p_away": 0.3489,
+      "used_ml": false,
+      "blend_ml_w": 0.0,
+      "ts_utc": "2026-11-24 00:45:57",
       "team_stats": {
         "schema": "betfree.pages_team_stats.v1",
         "recent_matches": 5,
@@ -194,13 +251,13 @@
           "n_matches": 0,
           "gf_avg": null,
           "ga_avg": null,
-          "name": "Vitória"
+          "name": "Feyenoord Rotterdam"
         },
         "away": {
           "n_matches": 0,
           "gf_avg": null,
           "ga_avg": null,
-          "name": "Red Bull Bragantino"
+          "name": "FC Porto"
         },
         "match_model_estimate": {
           "label_es": "Heurística del modelo para este encuentro",
@@ -232,17 +289,74 @@
       }
     },
     {
-      "event_id": 401934686,
-      "local_date_iso": "2026-11-19",
-      "slug": "uru.1",
-      "home_team": "Peñarol",
-      "away_team": "Cerro Largo",
+      "event_id": 401915295,
+      "local_date_iso": "2026-11-24",
+      "slug": "uefa.champions",
+      "home_team": "Arsenal",
+      "away_team": "Borussia Dortmund",
+      "p_home": 0.6292,
+      "p_draw": 0.2136,
+      "p_away": 0.1572,
+      "used_ml": false,
+      "blend_ml_w": 0.0,
+      "ts_utc": "2026-11-24 00:45:57",
+      "team_stats": {
+        "schema": "betfree.pages_team_stats.v1",
+        "recent_matches": 5,
+        "hist_competition_hint": null,
+        "home": {
+          "n_matches": 5,
+          "gf_avg": 1.6,
+          "ga_avg": 1.4,
+          "name": "Arsenal"
+        },
+        "away": {
+          "n_matches": 0,
+          "gf_avg": null,
+          "ga_avg": null,
+          "name": "Borussia Dortmund"
+        },
+        "match_model_estimate": {
+          "label_es": "Heurística del modelo para este encuentro",
+          "p_home": 0.6292,
+          "p_draw": 0.2136,
+          "p_away": 0.1572,
+          "x_goals_home": 1.932,
+          "x_goals_away": 0.844,
+          "yellow_cards_home": 2.59,
+          "yellow_cards_away": 1.46,
+          "yellow_cards_total": 4.05,
+          "corners_home": 5.31,
+          "corners_away": 4.19,
+          "corners_total": 9.5
+        },
+        "h2h": {
+          "schema": "betfree.pages_h2h.v1",
+          "meetings": 0,
+          "competition_filter": null,
+          "record_wdl_home": {
+            "w": 0,
+            "d": 0,
+            "l": 0
+          },
+          "avg_total_goals": null,
+          "recent": [],
+          "note_es": "Sin enfrentamientos previos en este CSV."
+        }
+      }
+    },
+    {
+      "event_id": 401915296,
+      "local_date_iso": "2026-11-24",
+      "slug": "uefa.champions",
+      "home_team": "Como",
+      "away_team": "AEK Athens",
       "p_home": 0.3975,
       "p_draw": 0.2536,
       "p_away": 0.3489,
       "used_ml": false,
       "blend_ml_w": 0.0,
-      "ts_utc": "2026-11-19 21:22:38",
+      "ts_utc": "2026-11-24 00:45:57",
       "team_stats": {
         "schema": "betfree.pages_team_stats.v1",
         "recent_matches": 5,
@@ -251,13 +365,13 @@
           "n_matches": 0,
           "gf_avg": null,
           "ga_avg": null,
-          "name": "Peñarol"
+          "name": "Como"
         },
         "away": {
           "n_matches": 0,
           "gf_avg": null,
           "ga_avg": null,
-          "name": "Cerro Largo"
+          "name": "AEK Athens"
         },
         "match_model_estimate": {
           "label_es": "Heurística del modelo para este encuentro",
@@ -289,17 +403,17 @@
       }
     },
     {
-      "event_id": 401934703,
-      "local_date_iso": "2026-11-19",
-      "slug": "uru.1",
-      "home_team": "Progreso",
-      "away_team": "Montevideo City Torque",
+      "event_id": 401915297,
+      "local_date_iso": "2026-11-24",
+      "slug": "uefa.champions",
+      "home_team": "Slovan Bratislava",
+      "away_team": "Real Betis",
       "p_home": 0.3975,
       "p_draw": 0.2536,
       "p_away": 0.3489,
       "used_ml": false,
       "blend_ml_w": 0.0,
-      "ts_utc": "2026-11-19 21:22:38",
+      "ts_utc": "2026-11-24 00:45:57",
       "team_stats": {
         "schema": "betfree.pages_team_stats.v1",
         "recent_matches": 5,
@@ -308,13 +422,13 @@
           "n_matches": 0,
           "gf_avg": null,
           "ga_avg": null,
-          "name": "Progreso"
+          "name": "Slovan Bratislava"
         },
         "away": {
           "n_matches": 0,
           "gf_avg": null,
           "ga_avg": null,
-          "name": "Montevideo City Torque"
+          "name": "Real Betis"
         },
         "match_model_estimate": {
           "label_es": "Heurística del modelo para este encuentro",
@@ -346,17 +460,74 @@
       }
     },
     {
-      "event_id": 401934704,
-      "local_date_iso": "2026-11-19",
-      "slug": "uru.1",
-      "home_team": "Boston River",
-      "away_team": "Deportivo Maldonado",
+      "event_id": 401915298,
+      "local_date_iso": "2026-11-24",
+      "slug": "uefa.champions",
+      "home_team": "Real Madrid",
+      "away_team": "PSV Eindhoven",
+      "p_home": 0.6023,
+      "p_draw": 0.2214,
+      "p_away": 0.1763,
+      "used_ml": false,
+      "blend_ml_w": 0.0,
+      "ts_utc": "2026-11-24 00:45:57",
+      "team_stats": {
+        "schema": "betfree.pages_team_stats.v1",
+        "recent_matches": 5,
+        "hist_competition_hint": null,
+        "home": {
+          "n_matches": 5,
+          "gf_avg": 2.4,
+          "ga_avg": 1.4,
+          "name": "Real Madrid"
+        },
+        "away": {
+          "n_matches": 0,
+          "gf_avg": null,
+          "ga_avg": null,
+          "name": "PSV Eindhoven"
+        },
+        "match_model_estimate": {
+          "label_es": "Heurística del modelo para este encuentro",
+          "p_home": 0.6023,
+          "p_draw": 0.2214,
+          "p_away": 0.1763,
+          "x_goals_home": 1.874,
+          "x_goals_away": 0.902,
+          "yellow_cards_home": 2.59,
+          "yellow_cards_away": 1.46,
+          "yellow_cards_total": 4.05,
+          "corners_home": 5.25,
+          "corners_away": 4.25,
+          "corners_total": 9.5
+        },
+        "h2h": {
+          "schema": "betfree.pages_h2h.v1",
+          "meetings": 0,
+          "competition_filter": null,
+          "record_wdl_home": {
+            "w": 0,
+            "d": 0,
+            "l": 0
+          },
+          "avg_total_goals": null,
+          "recent": [],
+          "note_es": "Sin enfrentamientos previos en este CSV."
+        }
+      }
+    },
+    {
+      "event_id": 401915299,
+      "local_date_iso": "2026-11-24",
+      "slug": "uefa.champions",
+      "home_team": "RB Leipzig",
+      "away_team": "Lens",
       "p_home": 0.3975,
       "p_draw": 0.2536,
       "p_away": 0.3489,
       "used_ml": false,
       "blend_ml_w": 0.0,
-      "ts_utc": "2026-11-19 21:22:38",
+      "ts_utc": "2026-11-24 00:45:57",
       "team_stats": {
         "schema": "betfree.pages_team_stats.v1",
         "recent_matches": 5,
@@ -365,13 +536,241 @@
           "n_matches": 0,
           "gf_avg": null,
           "ga_avg": null,
-          "name": "Boston River"
+          "name": "RB Leipzig"
         },
         "away": {
           "n_matches": 0,
           "gf_avg": null,
           "ga_avg": null,
-          "name": "Deportivo Maldonado"
+          "name": "Lens"
+        },
+        "match_model_estimate": {
+          "label_es": "Heurística del modelo para este encuentro",
+          "p_home": 0.3975,
+          "p_draw": 0.2536,
+          "p_away": 0.3489,
+          "x_goals_home": 1.442,
+          "x_goals_away": 1.335,
+          "yellow_cards_home": 2.1,
+          "yellow_cards_away": 1.95,
+          "yellow_cards_total": 4.05,
+          "corners_home": 4.8,
+          "corners_away": 4.7,
+          "corners_total": 9.5
+        },
+        "h2h": {
+          "schema": "betfree.pages_h2h.v1",
+          "meetings": 0,
+          "competition_filter": null,
+          "record_wdl_home": {
+            "w": 0,
+            "d": 0,
+            "l": 0
+          },
+          "avg_total_goals": null,
+          "recent": [],
+          "note_es": "Sin enfrentamientos previos en este CSV."
+        }
+      }
+    },
+    {
+      "event_id": 401915300,
+      "local_date_iso": "2026-11-24",
+      "slug": "uefa.champions",
+      "home_team": "Galatasaray",
+      "away_team": "Aston Villa",
+      "p_home": 0.2551,
+      "p_draw": 0.2433,
+      "p_away": 0.5016,
+      "used_ml": false,
+      "blend_ml_w": 0.0,
+      "ts_utc": "2026-11-24 00:45:57",
+      "team_stats": {
+        "schema": "betfree.pages_team_stats.v1",
+        "recent_matches": 5,
+        "hist_competition_hint": null,
+        "home": {
+          "n_matches": 0,
+          "gf_avg": null,
+          "ga_avg": null,
+          "name": "Galatasaray"
+        },
+        "away": {
+          "n_matches": 5,
+          "gf_avg": 1.0,
+          "ga_avg": 0.8,
+          "name": "Aston Villa"
+        },
+        "match_model_estimate": {
+          "label_es": "Heurística del modelo para este encuentro",
+          "p_home": 0.2551,
+          "p_draw": 0.2433,
+          "p_away": 0.5016,
+          "x_goals_home": 1.114,
+          "x_goals_away": 1.662,
+          "yellow_cards_home": 1.63,
+          "yellow_cards_away": 2.42,
+          "yellow_cards_total": 4.05,
+          "corners_home": 4.47,
+          "corners_away": 5.03,
+          "corners_total": 9.5
+        },
+        "h2h": {
+          "schema": "betfree.pages_h2h.v1",
+          "meetings": 0,
+          "competition_filter": null,
+          "record_wdl_home": {
+            "w": 0,
+            "d": 0,
+            "l": 0
+          },
+          "avg_total_goals": null,
+          "recent": [],
+          "note_es": "Sin enfrentamientos previos en este CSV."
+        }
+      }
+    },
+    {
+      "event_id": 401915379,
+      "local_date_iso": "2026-11-24",
+      "slug": "uefa.champions",
+      "home_team": "Manchester City",
+      "away_team": "Napoli",
+      "p_home": 0.3975,
+      "p_draw": 0.2536,
+      "p_away": 0.3489,
+      "used_ml": false,
+      "blend_ml_w": 0.0,
+      "ts_utc": "2026-11-24 00:45:57",
+      "team_stats": {
+        "schema": "betfree.pages_team_stats.v1",
+        "recent_matches": 5,
+        "hist_competition_hint": null,
+        "home": {
+          "n_matches": 0,
+          "gf_avg": null,
+          "ga_avg": null,
+          "name": "Manchester City"
+        },
+        "away": {
+          "n_matches": 0,
+          "gf_avg": null,
+          "ga_avg": null,
+          "name": "Napoli"
+        },
+        "match_model_estimate": {
+          "label_es": "Heurística del modelo para este encuentro",
+          "p_home": 0.3975,
+          "p_draw": 0.2536,
+          "p_away": 0.3489,
+          "x_goals_home": 1.442,
+          "x_goals_away": 1.335,
+          "yellow_cards_home": 2.1,
+          "yellow_cards_away": 1.95,
+          "yellow_cards_total": 4.05,
+          "corners_home": 4.8,
+          "corners_away": 4.7,
+          "corners_total": 9.5
+        },
+        "h2h": {
+          "schema": "betfree.pages_h2h.v1",
+          "meetings": 0,
+          "competition_filter": null,
+          "record_wdl_home": {
+            "w": 0,
+            "d": 0,
+            "l": 0
+          },
+          "avg_total_goals": null,
+          "recent": [],
+          "note_es": "Sin enfrentamientos previos en este CSV."
+        }
+      }
+    },
+    {
+      "event_id": 401915380,
+      "local_date_iso": "2026-11-24",
+      "slug": "uefa.champions",
+      "home_team": "Bodo/Glimt",
+      "away_team": "LASK Linz",
+      "p_home": 0.3975,
+      "p_draw": 0.2536,
+      "p_away": 0.3489,
+      "used_ml": false,
+      "blend_ml_w": 0.0,
+      "ts_utc": "2026-11-24 00:45:57",
+      "team_stats": {
+        "schema": "betfree.pages_team_stats.v1",
+        "recent_matches": 5,
+        "hist_competition_hint": null,
+        "home": {
+          "n_matches": 0,
+          "gf_avg": null,
+          "ga_avg": null,
+          "name": "Bodo/Glimt"
+        },
+        "away": {
+          "n_matches": 0,
+          "gf_avg": null,
+          "ga_avg": null,
+          "name": "LASK Linz"
+        },
+        "match_model_estimate": {
+          "label_es": "Heurística del modelo para este encuentro",
+          "p_home": 0.3975,
+          "p_draw": 0.2536,
+          "p_away": 0.3489,
+          "x_goals_home": 1.442,
+          "x_goals_away": 1.335,
+          "yellow_cards_home": 2.1,
+          "yellow_cards_away": 1.95,
+          "yellow_cards_total": 4.05,
+          "corners_home": 4.8,
+          "corners_away": 4.7,
+          "corners_total": 9.5
+        },
+        "h2h": {
+          "schema": "betfree.pages_h2h.v1",
+          "meetings": 0,
+          "competition_filter": null,
+          "record_wdl_home": {
+            "w": 0,
+            "d": 0,
+            "l": 0
+          },
+          "avg_total_goals": null,
+          "recent": [],
+          "note_es": "Sin enfrentamientos previos en este CSV."
+        }
+      }
+    },
+    {
+      "event_id": 401934688,
+      "local_date_iso": "2026-11-24",
+      "slug": "col.1",
+      "home_team": "Millonarios",
+      "away_team": "Atlético Bucaramanga",
+      "p_home": 0.3975,
+      "p_draw": 0.2536,
+      "p_away": 0.3489,
+      "used_ml": false,
+      "blend_ml_w": 0.0,
+      "ts_utc": "2026-11-24 00:45:57",
+      "team_stats": {
+        "schema": "betfree.pages_team_stats.v1",
+        "recent_matches": 5,
+        "hist_competition_hint": null,
+        "home": {
+          "n_matches": 0,
+          "gf_avg": null,
+          "ga_avg": null,
+          "name": "Millonarios"
+        },
+        "away": {
+          "n_matches": 0,
+          "gf_avg": null,
+          "ga_avg": null,
+          "name": "Atlético Bucaramanga"
         },
         "match_model_estimate": {
           "label_es": "Heurística del modelo para este encuentro",
