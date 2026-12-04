@@ -1,77 +1,20 @@
 {
   "schema": "betfree.pages_predictions.v2",
-  "generated_at_utc": "2026-12-01T03:47:19.607618+00:00",
+  "generated_at_utc": "2026-12-04T08:21:59.837164+00:00",
   "db_path_hint": "betfree.db",
   "items": [
     {
-      "event_id": 401879221,
-      "local_date_iso": "2026-12-01",
-      "slug": "eng.1",
-      "home_team": "Coventry City",
-      "away_team": "Ipswich Town",
-      "p_home": 0.4022,
-      "p_draw": 0.2457,
-      "p_away": 0.3521,
-      "used_ml": false,
-      "blend_ml_w": 0.0,
-      "ts_utc": "2026-12-01 03:47:19",
-      "team_stats": {
-        "schema": "betfree.pages_team_stats.v1",
-        "recent_matches": 5,
-        "hist_competition_hint": "E0",
-        "home": {
-          "n_matches": 0,
-          "gf_avg": null,
-          "ga_avg": null,
-          "name": "Coventry City"
-        },
-        "away": {
-          "n_matches": 0,
-          "gf_avg": null,
-          "ga_avg": null,
-          "name": "Ipswich Town"
-        },
-        "match_model_estimate": {
-          "label_es": "Heurística del modelo para este encuentro",
-          "p_home": 0.4022,
-          "p_draw": 0.2457,
-          "p_away": 0.3521,
-          "x_goals_home": 1.524,
-          "x_goals_away": 1.411,
-          "yellow_cards_home": 2.1,
-          "yellow_cards_away": 1.95,
-          "yellow_cards_total": 4.05,
-          "corners_home": 4.8,
-          "corners_away": 4.7,
-          "corners_total": 9.5
-        },
-        "h2h": {
-          "schema": "betfree.pages_h2h.v1",
-          "meetings": 0,
-          "competition_filter": null,
-          "record_wdl_home": {
-            "w": 0,
-            "d": 0,
-            "l": 0
-          },
-          "avg_total_goals": null,
-          "recent": [],
-          "note_es": "Sin enfrentamientos previos en este CSV (competición E0)."
-        }
-      }
-    },
-    {
-      "event_id": 401912257,
-      "local_date_iso": "2026-12-01",
-      "slug": "ita.coppa_italia",
-      "home_team": "Internazionale",
-      "away_team": "Genoa",
+      "event_id": 401843502,
+      "local_date_iso": "2026-12-04",
+      "slug": "nor.1",
+      "home_team": "Molde",
+      "away_team": "Viking FK",
       "p_home": 0.3975,
       "p_draw": 0.2536,
       "p_away": 0.3489,
       "used_ml": false,
       "blend_ml_w": 0.0,
-      "ts_utc": "2026-12-01 03:47:19",
+      "ts_utc": "2026-12-04 08:21:59",
       "team_stats": {
         "schema": "betfree.pages_team_stats.v1",
         "recent_matches": 5,
@@ -80,13 +23,13 @@
           "n_matches": 0,
           "gf_avg": null,
           "ga_avg": null,
-          "name": "Internazionale"
+          "name": "Molde"
         },
         "away": {
           "n_matches": 0,
           "gf_avg": null,
           "ga_avg": null,
-          "name": "Genoa"
+          "name": "Viking FK"
         },
         "match_model_estimate": {
           "label_es": "Heurística del modelo para este encuentro",
@@ -118,17 +61,188 @@
       }
     },
     {
-      "event_id": 401930034,
-      "local_date_iso": "2026-12-01",
-      "slug": "bol.1",
-      "home_team": "Real Tomayapo",
-      "away_team": "Guabirá",
+      "event_id": 401874984,
+      "local_date_iso": "2026-12-04",
+      "slug": "ita.1",
+      "home_team": "Bologna",
+      "away_team": "AS Roma",
       "p_home": 0.3975,
       "p_draw": 0.2536,
       "p_away": 0.3489,
       "used_ml": false,
       "blend_ml_w": 0.0,
-      "ts_utc": "2026-12-01 03:47:19",
+      "ts_utc": "2026-12-04 08:21:59",
+      "team_stats": {
+        "schema": "betfree.pages_team_stats.v1",
+        "recent_matches": 5,
+        "hist_competition_hint": "I1",
+        "home": {
+          "n_matches": 0,
+          "gf_avg": null,
+          "ga_avg": null,
+          "name": "Bologna"
+        },
+        "away": {
+          "n_matches": 0,
+          "gf_avg": null,
+          "ga_avg": null,
+          "name": "AS Roma"
+        },
+        "match_model_estimate": {
+          "label_es": "Heurística del modelo para este encuentro",
+          "p_home": 0.3975,
+          "p_draw": 0.2536,
+          "p_away": 0.3489,
+          "x_goals_home": 1.442,
+          "x_goals_away": 1.335,
+          "yellow_cards_home": 2.1,
+          "yellow_cards_away": 1.95,
+          "yellow_cards_total": 4.05,
+          "corners_home": 4.8,
+          "corners_away": 4.7,
+          "corners_total": 9.5
+        },
+        "h2h": {
+          "schema": "betfree.pages_h2h.v1",
+          "meetings": 0,
+          "competition_filter": null,
+          "record_wdl_home": {
+            "w": 0,
+            "d": 0,
+            "l": 0
+          },
+          "avg_total_goals": null,
+          "recent": [],
+          "note_es": "Sin enfrentamientos previos en este CSV (competición I1)."
+        }
+      }
+    },
+    {
+      "event_id": 401875522,
+      "local_date_iso": "2026-12-04",
+      "slug": "ned.1",
+      "home_team": "Telstar",
+      "away_team": "FC Groningen",
+      "p_home": 0.3975,
+      "p_draw": 0.2536,
+      "p_away": 0.3489,
+      "used_ml": false,
+      "blend_ml_w": 0.0,
+      "ts_utc": "2026-12-04 08:21:59",
+      "team_stats": {
+        "schema": "betfree.pages_team_stats.v1",
+        "recent_matches": 5,
+        "hist_competition_hint": "N1",
+        "home": {
+          "n_matches": 0,
+          "gf_avg": null,
+          "ga_avg": null,
+          "name": "Telstar"
+        },
+        "away": {
+          "n_matches": 0,
+          "gf_avg": null,
+          "ga_avg": null,
+          "name": "FC Groningen"
+        },
+        "match_model_estimate": {
+          "label_es": "Heurística del modelo para este encuentro",
+          "p_home": 0.3975,
+          "p_draw": 0.2536,
+          "p_away": 0.3489,
+          "x_goals_home": 1.442,
+          "x_goals_away": 1.335,
+          "yellow_cards_home": 2.1,
+          "yellow_cards_away": 1.95,
+          "yellow_cards_total": 4.05,
+          "corners_home": 4.8,
+          "corners_away": 4.7,
+          "corners_total": 9.5
+        },
+        "h2h": {
+          "schema": "betfree.pages_h2h.v1",
+          "meetings": 0,
+          "competition_filter": null,
+          "record_wdl_home": {
+            "w": 0,
+            "d": 0,
+            "l": 0
+          },
+          "avg_total_goals": null,
+          "recent": [],
+          "note_es": "Sin enfrentamientos previos en este CSV (competición N1)."
+        }
+      }
+    },
+    {
+      "event_id": 401876378,
+      "local_date_iso": "2026-12-04",
+      "slug": "fra.1",
+      "home_team": "Toulouse",
+      "away_team": "Paris Saint-Germain",
+      "p_home": 0.3975,
+      "p_draw": 0.2536,
+      "p_away": 0.3489,
+      "used_ml": false,
+      "blend_ml_w": 0.0,
+      "ts_utc": "2026-12-04 08:21:59",
+      "team_stats": {
+        "schema": "betfree.pages_team_stats.v1",
+        "recent_matches": 5,
+        "hist_competition_hint": "F1",
+        "home": {
+          "n_matches": 0,
+          "gf_avg": null,
+          "ga_avg": null,
+          "name": "Toulouse"
+        },
+        "away": {
+          "n_matches": 0,
+          "gf_avg": null,
+          "ga_avg": null,
+          "name": "Paris Saint-Germain"
+        },
+        "match_model_estimate": {
+          "label_es": "Heurística del modelo para este encuentro",
+          "p_home": 0.3975,
+          "p_draw": 0.2536,
+          "p_away": 0.3489,
+          "x_goals_home": 1.442,
+          "x_goals_away": 1.335,
+          "yellow_cards_home": 2.1,
+          "yellow_cards_away": 1.95,
+          "yellow_cards_total": 4.05,
+          "corners_home": 4.8,
+          "corners_away": 4.7,
+          "corners_total": 9.5
+        },
+        "h2h": {
+          "schema": "betfree.pages_h2h.v1",
+          "meetings": 0,
+          "competition_filter": null,
+          "record_wdl_home": {
+            "w": 0,
+            "d": 0,
+            "l": 0
+          },
+          "avg_total_goals": null,
+          "recent": [],
+          "note_es": "Sin enfrentamientos previos en este CSV (competición F1)."
+        }
+      }
+    },
+    {
+      "event_id": 401879790,
+      "local_date_iso": "2026-12-04",
+      "slug": "rus.1",
+      "home_team": "Dynamo Makhachkala",
+      "away_team": "Krylia Sovetov",
+      "p_home": 0.3975,
+      "p_draw": 0.2536,
+      "p_away": 0.3489,
+      "used_ml": false,
+      "blend_ml_w": 0.0,
+      "ts_utc": "2026-12-04 08:21:59",
       "team_stats": {
         "schema": "betfree.pages_team_stats.v1",
         "recent_matches": 5,
@@ -137,13 +251,13 @@
           "n_matches": 0,
           "gf_avg": null,
           "ga_avg": null,
-          "name": "Real Tomayapo"
+          "name": "Dynamo Makhachkala"
         },
         "away": {
           "n_matches": 0,
           "gf_avg": null,
           "ga_avg": null,
-          "name": "Guabirá"
+          "name": "Krylia Sovetov"
         },
         "match_model_estimate": {
           "label_es": "Heurística del modelo para este encuentro",
@@ -175,17 +289,17 @@
       }
     },
     {
-      "event_id": 401930044,
-      "local_date_iso": "2026-12-01",
-      "slug": "bol.1",
-      "home_team": "Real Potosí",
-      "away_team": "Universitario de Vinto",
+      "event_id": 401881732,
+      "local_date_iso": "2026-12-04",
+      "slug": "aut.1",
+      "home_team": "SC Rheindorf Altach",
+      "away_team": "RB Salzburg",
       "p_home": 0.3975,
       "p_draw": 0.2536,
       "p_away": 0.3489,
       "used_ml": false,
       "blend_ml_w": 0.0,
-      "ts_utc": "2026-12-01 03:47:19",
+      "ts_utc": "2026-12-04 08:21:59",
       "team_stats": {
         "schema": "betfree.pages_team_stats.v1",
         "recent_matches": 5,
@@ -194,13 +308,13 @@
           "n_matches": 0,
           "gf_avg": null,
           "ga_avg": null,
-          "name": "Real Potosí"
+          "name": "SC Rheindorf Altach"
         },
         "away": {
           "n_matches": 0,
           "gf_avg": null,
           "ga_avg": null,
-          "name": "Universitario de Vinto"
+          "name": "RB Salzburg"
         },
         "match_model_estimate": {
           "label_es": "Heurística del modelo para este encuentro",
@@ -232,45 +346,45 @@
       }
     },
     {
-      "event_id": 401930045,
-      "local_date_iso": "2026-12-01",
-      "slug": "bol.1",
-      "home_team": "Real Oruro",
-      "away_team": "ABB",
-      "p_home": 0.3975,
-      "p_draw": 0.2536,
-      "p_away": 0.3489,
+      "event_id": 401882786,
+      "local_date_iso": "2026-12-04",
+      "slug": "esp.1",
+      "home_team": "Alavés",
+      "away_team": "Espanyol",
+      "p_home": 0.3857,
+      "p_draw": 0.2626,
+      "p_away": 0.3517,
       "used_ml": false,
       "blend_ml_w": 0.0,
-      "ts_utc": "2026-12-01 03:47:19",
+      "ts_utc": "2026-12-04 08:21:59",
       "team_stats": {
         "schema": "betfree.pages_team_stats.v1",
         "recent_matches": 5,
-        "hist_competition_hint": null,
+        "hist_competition_hint": "SP1",
         "home": {
-          "n_matches": 0,
-          "gf_avg": null,
-          "ga_avg": null,
-          "name": "Real Oruro"
+          "n_matches": 5,
+          "gf_avg": 0.6,
+          "ga_avg": 0.4,
+          "name": "Alavés"
         },
         "away": {
           "n_matches": 0,
           "gf_avg": null,
           "ga_avg": null,
-          "name": "ABB"
+          "name": "Espanyol"
         },
         "match_model_estimate": {
           "label_es": "Heurística del modelo para este encuentro",
-          "p_home": 0.3975,
-          "p_draw": 0.2536,
-          "p_away": 0.3489,
-          "x_goals_home": 1.442,
-          "x_goals_away": 1.335,
-          "yellow_cards_home": 2.1,
-          "yellow_cards_away": 1.95,
+          "p_home": 0.3857,
+          "p_draw": 0.2626,
+          "p_away": 0.3517,
+          "x_goals_home": 1.346,
+          "x_goals_away": 1.273,
+          "yellow_cards_home": 2.08,
+          "yellow_cards_away": 1.97,
           "yellow_cards_total": 4.05,
-          "corners_home": 4.8,
-          "corners_away": 4.7,
+          "corners_home": 4.79,
+          "corners_away": 4.71,
           "corners_total": 9.5
         },
         "h2h": {
@@ -284,482 +398,26 @@
           },
           "avg_total_goals": null,
           "recent": [],
-          "note_es": "Sin enfrentamientos previos en este CSV."
+          "note_es": "Sin enfrentamientos previos en este CSV (competición SP1)."
         }
       }
     },
     {
-      "event_id": 401932560,
-      "local_date_iso": "2026-12-01",
-      "slug": "ned.cup",
-      "home_team": "AFC",
-      "away_team": "Purmersteijn",
-      "p_home": 0.3975,
-      "p_draw": 0.2536,
-      "p_away": 0.3489,
-      "used_ml": false,
-      "blend_ml_w": 0.0,
-      "ts_utc": "2026-12-01 03:47:19",
-      "team_stats": {
-        "schema": "betfree.pages_team_stats.v1",
-        "recent_matches": 5,
-        "hist_competition_hint": null,
-        "home": {
-          "n_matches": 0,
-          "gf_avg": null,
-          "ga_avg": null,
-          "name": "AFC"
-        },
-        "away": {
-          "n_matches": 0,
-          "gf_avg": null,
-          "ga_avg": null,
-          "name": "Purmersteijn"
-        },
-        "match_model_estimate": {
-          "label_es": "Heurística del modelo para este encuentro",
-          "p_home": 0.3975,
-          "p_draw": 0.2536,
-          "p_away": 0.3489,
-          "x_goals_home": 1.442,
-          "x_goals_away": 1.335,
-          "yellow_cards_home": 2.1,
-          "yellow_cards_away": 1.95,
-          "yellow_cards_total": 4.05,
-          "corners_home": 4.8,
-          "corners_away": 4.7,
-          "corners_total": 9.5
-        },
-        "h2h": {
-          "schema": "betfree.pages_h2h.v1",
-          "meetings": 0,
-          "competition_filter": null,
-          "record_wdl_home": {
-            "w": 0,
-            "d": 0,
-            "l": 0
-          },
-          "avg_total_goals": null,
-          "recent": [],
-          "note_es": "Sin enfrentamientos previos en este CSV."
-        }
-      }
-    },
-    {
-      "event_id": 401932564,
-      "local_date_iso": "2026-12-01",
-      "slug": "ned.cup",
-      "home_team": "RKC Waalwijk",
-      "away_team": "SC Cambuur",
-      "p_home": 0.3975,
-      "p_draw": 0.2536,
-      "p_away": 0.3489,
-      "used_ml": false,
-      "blend_ml_w": 0.0,
-      "ts_utc": "2026-12-01 03:47:19",
-      "team_stats": {
-        "schema": "betfree.pages_team_stats.v1",
-        "recent_matches": 5,
-        "hist_competition_hint": null,
-        "home": {
-          "n_matches": 0,
-          "gf_avg": null,
-          "ga_avg": null,
-          "name": "RKC Waalwijk"
-        },
-        "away": {
-          "n_matches": 0,
-          "gf_avg": null,
-          "ga_avg": null,
-          "name": "SC Cambuur"
-        },
-        "match_model_estimate": {
-          "label_es": "Heurística del modelo para este encuentro",
-          "p_home": 0.3975,
-          "p_draw": 0.2536,
-          "p_away": 0.3489,
-          "x_goals_home": 1.442,
-          "x_goals_away": 1.335,
-          "yellow_cards_home": 2.1,
-          "yellow_cards_away": 1.95,
-          "yellow_cards_total": 4.05,
-          "corners_home": 4.8,
-          "corners_away": 4.7,
-          "corners_total": 9.5
-        },
-        "h2h": {
-          "schema": "betfree.pages_h2h.v1",
-          "meetings": 0,
-          "competition_filter": null,
-          "record_wdl_home": {
-            "w": 0,
-            "d": 0,
-            "l": 0
-          },
-          "avg_total_goals": null,
-          "recent": [],
-          "note_es": "Sin enfrentamientos previos en este CSV."
-        }
-      }
-    },
-    {
-      "event_id": 401932565,
-      "local_date_iso": "2026-12-01",
-      "slug": "ned.cup",
-      "home_team": "NAC Breda",
-      "away_team": "SC Genemuiden",
-      "p_home": 0.3975,
-      "p_draw": 0.2536,
-      "p_away": 0.3489,
-      "used_ml": false,
-      "blend_ml_w": 0.0,
-      "ts_utc": "2026-12-01 03:47:19",
-      "team_stats": {
-        "schema": "betfree.pages_team_stats.v1",
-        "recent_matches": 5,
-        "hist_competition_hint": null,
-        "home": {
-          "n_matches": 0,
-          "gf_avg": null,
-          "ga_avg": null,
-          "name": "NAC Breda"
-        },
-        "away": {
-          "n_matches": 0,
-          "gf_avg": null,
-          "ga_avg": null,
-          "name": "SC Genemuiden"
-        },
-        "match_model_estimate": {
-          "label_es": "Heurística del modelo para este encuentro",
-          "p_home": 0.3975,
-          "p_draw": 0.2536,
-          "p_away": 0.3489,
-          "x_goals_home": 1.442,
-          "x_goals_away": 1.335,
-          "yellow_cards_home": 2.1,
-          "yellow_cards_away": 1.95,
-          "yellow_cards_total": 4.05,
-          "corners_home": 4.8,
-          "corners_away": 4.7,
-          "corners_total": 9.5
-        },
-        "h2h": {
-          "schema": "betfree.pages_h2h.v1",
-          "meetings": 0,
-          "competition_filter": null,
-          "record_wdl_home": {
-            "w": 0,
-            "d": 0,
-            "l": 0
-          },
-          "avg_total_goals": null,
-          "recent": [],
-          "note_es": "Sin enfrentamientos previos en este CSV."
-        }
-      }
-    },
-    {
-      "event_id": 401932566,
-      "local_date_iso": "2026-12-01",
-      "slug": "ned.cup",
-      "home_team": "Go Ahead Eagles",
-      "away_team": "TOP Oss",
-      "p_home": 0.3975,
-      "p_draw": 0.2536,
-      "p_away": 0.3489,
-      "used_ml": false,
-      "blend_ml_w": 0.0,
-      "ts_utc": "2026-12-01 03:47:19",
-      "team_stats": {
-        "schema": "betfree.pages_team_stats.v1",
-        "recent_matches": 5,
-        "hist_competition_hint": null,
-        "home": {
-          "n_matches": 0,
-          "gf_avg": null,
-          "ga_avg": null,
-          "name": "Go Ahead Eagles"
-        },
-        "away": {
-          "n_matches": 0,
-          "gf_avg": null,
-          "ga_avg": null,
-          "name": "TOP Oss"
-        },
-        "match_model_estimate": {
-          "label_es": "Heurística del modelo para este encuentro",
-          "p_home": 0.3975,
-          "p_draw": 0.2536,
-          "p_away": 0.3489,
-          "x_goals_home": 1.442,
-          "x_goals_away": 1.335,
-          "yellow_cards_home": 2.1,
-          "yellow_cards_away": 1.95,
-          "yellow_cards_total": 4.05,
-          "corners_home": 4.8,
-          "corners_away": 4.7,
-          "corners_total": 9.5
-        },
-        "h2h": {
-          "schema": "betfree.pages_h2h.v1",
-          "meetings": 0,
-          "competition_filter": null,
-          "record_wdl_home": {
-            "w": 0,
-            "d": 0,
-            "l": 0
-          },
-          "avg_total_goals": null,
-          "recent": [],
-          "note_es": "Sin enfrentamientos previos en este CSV."
-        }
-      }
-    },
-    {
-      "event_id": 401932628,
-      "local_date_iso": "2026-12-01",
-      "slug": "ned.cup",
-      "home_team": "Willem II",
-      "away_team": "Excelsior",
-      "p_home": 0.3975,
-      "p_draw": 0.2536,
-      "p_away": 0.3489,
-      "used_ml": false,
-      "blend_ml_w": 0.0,
-      "ts_utc": "2026-12-01 03:47:19",
-      "team_stats": {
-        "schema": "betfree.pages_team_stats.v1",
-        "recent_matches": 5,
-        "hist_competition_hint": null,
-        "home": {
-          "n_matches": 0,
-          "gf_avg": null,
-          "ga_avg": null,
-          "name": "Willem II"
-        },
-        "away": {
-          "n_matches": 0,
-          "gf_avg": null,
-          "ga_avg": null,
-          "name": "Excelsior"
-        },
-        "match_model_estimate": {
-          "label_es": "Heurística del modelo para este encuentro",
-          "p_home": 0.3975,
-          "p_draw": 0.2536,
-          "p_away": 0.3489,
-          "x_goals_home": 1.442,
-          "x_goals_away": 1.335,
-          "yellow_cards_home": 2.1,
-          "yellow_cards_away": 1.95,
-          "yellow_cards_total": 4.05,
-          "corners_home": 4.8,
-          "corners_away": 4.7,
-          "corners_total": 9.5
-        },
-        "h2h": {
-          "schema": "betfree.pages_h2h.v1",
-          "meetings": 0,
-          "competition_filter": null,
-          "record_wdl_home": {
-            "w": 0,
-            "d": 0,
-            "l": 0
-          },
-          "avg_total_goals": null,
-          "recent": [],
-          "note_es": "Sin enfrentamientos previos en este CSV."
-        }
-      }
-    },
-    {
-      "event_id": 401932629,
-      "local_date_iso": "2026-12-01",
-      "slug": "ned.cup",
-      "home_team": "Almere City",
-      "away_team": "VVSB",
-      "p_home": 0.3975,
-      "p_draw": 0.2536,
-      "p_away": 0.3489,
-      "used_ml": false,
-      "blend_ml_w": 0.0,
-      "ts_utc": "2026-12-01 03:47:19",
-      "team_stats": {
-        "schema": "betfree.pages_team_stats.v1",
-        "recent_matches": 5,
-        "hist_competition_hint": null,
-        "home": {
-          "n_matches": 0,
-          "gf_avg": null,
-          "ga_avg": null,
-          "name": "Almere City"
-        },
-        "away": {
-          "n_matches": 0,
-          "gf_avg": null,
-          "ga_avg": null,
-          "name": "VVSB"
-        },
-        "match_model_estimate": {
-          "label_es": "Heurística del modelo para este encuentro",
-          "p_home": 0.3975,
-          "p_draw": 0.2536,
-          "p_away": 0.3489,
-          "x_goals_home": 1.442,
-          "x_goals_away": 1.335,
-          "yellow_cards_home": 2.1,
-          "yellow_cards_away": 1.95,
-          "yellow_cards_total": 4.05,
-          "corners_home": 4.8,
-          "corners_away": 4.7,
-          "corners_total": 9.5
-        },
-        "h2h": {
-          "schema": "betfree.pages_h2h.v1",
-          "meetings": 0,
-          "competition_filter": null,
-          "record_wdl_home": {
-            "w": 0,
-            "d": 0,
-            "l": 0
-          },
-          "avg_total_goals": null,
-          "recent": [],
-          "note_es": "Sin enfrentamientos previos en este CSV."
-        }
-      }
-    },
-    {
-      "event_id": 401932915,
-      "local_date_iso": "2026-12-01",
-      "slug": "ger.dfb_pokal",
-      "home_team": "Borussia Mönchengladbach",
-      "away_team": "SV Darmstadt 98",
-      "p_home": 0.3975,
-      "p_draw": 0.2536,
-      "p_away": 0.3489,
-      "used_ml": false,
-      "blend_ml_w": 0.0,
-      "ts_utc": "2026-12-01 03:47:19",
-      "team_stats": {
-        "schema": "betfree.pages_team_stats.v1",
-        "recent_matches": 5,
-        "hist_competition_hint": null,
-        "home": {
-          "n_matches": 0,
-          "gf_avg": null,
-          "ga_avg": null,
-          "name": "Borussia Mönchengladbach"
-        },
-        "away": {
-          "n_matches": 0,
-          "gf_avg": null,
-          "ga_avg": null,
-          "name": "SV Darmstadt 98"
-        },
-        "match_model_estimate": {
-          "label_es": "Heurística del modelo para este encuentro",
-          "p_home": 0.3975,
-          "p_draw": 0.2536,
-          "p_away": 0.3489,
-          "x_goals_home": 1.442,
-          "x_goals_away": 1.335,
-          "yellow_cards_home": 2.1,
-          "yellow_cards_away": 1.95,
-          "yellow_cards_total": 4.05,
-          "corners_home": 4.8,
-          "corners_away": 4.7,
-          "corners_total": 9.5
-        },
-        "h2h": {
-          "schema": "betfree.pages_h2h.v1",
-          "meetings": 0,
-          "competition_filter": null,
-          "record_wdl_home": {
-            "w": 0,
-            "d": 0,
-            "l": 0
-          },
-          "avg_total_goals": null,
-          "recent": [],
-          "note_es": "Sin enfrentamientos previos en este CSV."
-        }
-      }
-    },
-    {
-      "event_id": 401932919,
-      "local_date_iso": "2026-12-01",
-      "slug": "ger.dfb_pokal",
-      "home_team": "Holstein Kiel",
-      "away_team": "FC Cologne",
-      "p_home": 0.3975,
-      "p_draw": 0.2536,
-      "p_away": 0.3489,
-      "used_ml": false,
-      "blend_ml_w": 0.0,
-      "ts_utc": "2026-12-01 03:47:19",
-      "team_stats": {
-        "schema": "betfree.pages_team_stats.v1",
-        "recent_matches": 5,
-        "hist_competition_hint": null,
-        "home": {
-          "n_matches": 0,
-          "gf_avg": null,
-          "ga_avg": null,
-          "name": "Holstein Kiel"
-        },
-        "away": {
-          "n_matches": 0,
-          "gf_avg": null,
-          "ga_avg": null,
-          "name": "FC Cologne"
-        },
-        "match_model_estimate": {
-          "label_es": "Heurística del modelo para este encuentro",
-          "p_home": 0.3975,
-          "p_draw": 0.2536,
-          "p_away": 0.3489,
-          "x_goals_home": 1.442,
-          "x_goals_away": 1.335,
-          "yellow_cards_home": 2.1,
-          "yellow_cards_away": 1.95,
-          "yellow_cards_total": 4.05,
-          "corners_home": 4.8,
-          "corners_away": 4.7,
-          "corners_total": 9.5
-        },
-        "h2h": {
-          "schema": "betfree.pages_h2h.v1",
-          "meetings": 0,
-          "competition_filter": null,
-          "record_wdl_home": {
-            "w": 0,
-            "d": 0,
-            "l": 0
-          },
-          "avg_total_goals": null,
-          "recent": [],
-          "note_es": "Sin enfrentamientos previos en este CSV."
-        }
-      }
-    },
-    {
-      "event_id": 401932935,
-      "local_date_iso": "2026-12-01",
-      "slug": "ger.dfb_pokal",
+      "event_id": 401884718,
+      "local_date_iso": "2026-12-04",
+      "slug": "ger.1",
       "home_team": "Bayern Munich",
-      "away_team": "Hertha Berlin",
+      "away_team": "SC Paderborn 07",
       "p_home": 0.3975,
       "p_draw": 0.2536,
       "p_away": 0.3489,
       "used_ml": false,
       "blend_ml_w": 0.0,
-      "ts_utc": "2026-12-01 03:47:19",
+      "ts_utc": "2026-12-04 08:21:59",
       "team_stats": {
         "schema": "betfree.pages_team_stats.v1",
         "recent_matches": 5,
-        "hist_competition_hint": null,
+        "hist_competition_hint": "D1",
         "home": {
           "n_matches": 0,
           "gf_avg": null,
@@ -770,7 +428,7 @@
           "n_matches": 0,
           "gf_avg": null,
           "ga_avg": null,
-          "name": "Hertha Berlin"
+          "name": "SC Paderborn 07"
         },
         "match_model_estimate": {
           "label_es": "Heurística del modelo para este encuentro",
@@ -797,37 +455,37 @@
           },
           "avg_total_goals": null,
           "recent": [],
-          "note_es": "Sin enfrentamientos previos en este CSV."
+          "note_es": "Sin enfrentamientos previos en este CSV (competición D1)."
         }
       }
     },
     {
-      "event_id": 401932937,
-      "local_date_iso": "2026-12-01",
-      "slug": "ger.dfb_pokal",
-      "home_team": "VfB Stuttgart",
-      "away_team": "Dynamo Dresden",
+      "event_id": 401885376,
+      "local_date_iso": "2026-12-04",
+      "slug": "por.1",
+      "home_team": "Sporting CP",
+      "away_team": "Maritimo",
       "p_home": 0.3975,
       "p_draw": 0.2536,
       "p_away": 0.3489,
       "used_ml": false,
       "blend_ml_w": 0.0,
-      "ts_utc": "2026-12-01 03:47:19",
+      "ts_utc": "2026-12-04 08:21:59",
       "team_stats": {
         "schema": "betfree.pages_team_stats.v1",
         "recent_matches": 5,
-        "hist_competition_hint": null,
+        "hist_competition_hint": "P1",
         "home": {
           "n_matches": 0,
           "gf_avg": null,
           "ga_avg": null,
-          "name": "VfB Stuttgart"
+          "name": "Sporting CP"
         },
         "away": {
           "n_matches": 0,
           "gf_avg": null,
           "ga_avg": null,
-          "name": "Dynamo Dresden"
+          "name": "Maritimo"
         },
         "match_model_estimate": {
           "label_es": "Heurística del modelo para este encuentro",
@@ -854,37 +512,37 @@
           },
           "avg_total_goals": null,
           "recent": [],
-          "note_es": "Sin enfrentamientos previos en este CSV."
+          "note_es": "Sin enfrentamientos previos en este CSV (competición P1)."
         }
       }
     },
     {
-      "event_id": 401936053,
-      "local_date_iso": "2026-12-01",
-      "slug": "col.1",
-      "home_team": "Atlético Bucaramanga",
-      "away_team": "Deportivo Cali",
+      "event_id": 401888231,
+      "local_date_iso": "2026-12-04",
+      "slug": "tur.1",
+      "home_team": "Galatasaray",
+      "away_team": "Caykur Rizespor",
       "p_home": 0.3975,
       "p_draw": 0.2536,
       "p_away": 0.3489,
       "used_ml": false,
       "blend_ml_w": 0.0,
-      "ts_utc": "2026-12-01 03:47:19",
+      "ts_utc": "2026-12-04 08:21:59",
       "team_stats": {
         "schema": "betfree.pages_team_stats.v1",
         "recent_matches": 5,
-        "hist_competition_hint": null,
+        "hist_competition_hint": "T1",
         "home": {
           "n_matches": 0,
           "gf_avg": null,
           "ga_avg": null,
-          "name": "Atlético Bucaramanga"
+          "name": "Galatasaray"
         },
         "away": {
           "n_matches": 0,
           "gf_avg": null,
           "ga_avg": null,
-          "name": "Deportivo Cali"
+          "name": "Caykur Rizespor"
         },
         "match_model_estimate": {
           "label_es": "Heurística del modelo para este encuentro",
@@ -911,79 +569,22 @@
           },
           "avg_total_goals": null,
           "recent": [],
-          "note_es": "Sin enfrentamientos previos en este CSV."
+          "note_es": "Sin enfrentamientos previos en este CSV (competición T1)."
         }
       }
     },
     {
-      "event_id": 401936397,
-      "local_date_iso": "2026-12-01",
-      "slug": "esp.copa_del_rey",
-      "home_team": "Gimnástica Torrelavega",
-      "away_team": "Alavés",
-      "p_home": 0.4043,
-      "p_draw": 0.2534,
-      "p_away": 0.3423,
-      "used_ml": false,
-      "blend_ml_w": 0.0,
-      "ts_utc": "2026-12-01 03:47:19",
-      "team_stats": {
-        "schema": "betfree.pages_team_stats.v1",
-        "recent_matches": 5,
-        "hist_competition_hint": null,
-        "home": {
-          "n_matches": 0,
-          "gf_avg": null,
-          "ga_avg": null,
-          "name": "Gimnástica Torrelavega"
-        },
-        "away": {
-          "n_matches": 5,
-          "gf_avg": 0.6,
-          "ga_avg": 0.4,
-          "name": "Alavés"
-        },
-        "match_model_estimate": {
-          "label_es": "Heurística del modelo para este encuentro",
-          "p_home": 0.4043,
-          "p_draw": 0.2534,
-          "p_away": 0.3423,
-          "x_goals_home": 1.456,
-          "x_goals_away": 1.32,
-          "yellow_cards_home": 2.12,
-          "yellow_cards_away": 1.93,
-          "yellow_cards_total": 4.05,
-          "corners_home": 4.82,
-          "corners_away": 4.68,
-          "corners_total": 9.5
-        },
-        "h2h": {
-          "schema": "betfree.pages_h2h.v1",
-          "meetings": 0,
-          "competition_filter": null,
-          "record_wdl_home": {
-            "w": 0,
-            "d": 0,
-            "l": 0
-          },
-          "avg_total_goals": null,
-          "recent": [],
-          "note_es": "Sin enfrentamientos previos en este CSV."
-        }
-      }
-    },
-    {
-      "event_id": 401936399,
-      "local_date_iso": "2026-12-01",
-      "slug": "esp.copa_del_rey",
-      "home_team": "Numancia",
-      "away_team": "Athletic Club",
+      "event_id": 401888550,
+      "local_date_iso": "2026-12-04",
+      "slug": "par.1",
+      "home_team": "Guaraní",
+      "away_team": "Sportivo Trinidense",
       "p_home": 0.3975,
       "p_draw": 0.2536,
       "p_away": 0.3489,
       "used_ml": false,
       "blend_ml_w": 0.0,
-      "ts_utc": "2026-12-01 03:47:19",
+      "ts_utc": "2026-12-04 08:21:59",
       "team_stats": {
         "schema": "betfree.pages_team_stats.v1",
         "recent_matches": 5,
@@ -992,13 +593,13 @@
           "n_matches": 0,
           "gf_avg": null,
           "ga_avg": null,
-          "name": "Numancia"
+          "name": "Guaraní"
         },
         "away": {
           "n_matches": 0,
           "gf_avg": null,
           "ga_avg": null,
-          "name": "Athletic Club"
+          "name": "Sportivo Trinidense"
         },
         "match_model_estimate": {
           "label_es": "Heurística del modelo para este encuentro",
@@ -1030,17 +631,17 @@
       }
     },
     {
-      "event_id": 401936400,
-      "local_date_iso": "2026-12-01",
-      "slug": "esp.copa_del_rey",
-      "home_team": "CE Europa",
-      "away_team": "Rayo Vallecano",
+      "event_id": 401888552,
+      "local_date_iso": "2026-12-04",
+      "slug": "par.1",
+      "home_team": "Club Olimpia",
+      "away_team": "Sportivo San Lorenzo",
       "p_home": 0.3975,
       "p_draw": 0.2536,
       "p_away": 0.3489,
       "used_ml": false,
       "blend_ml_w": 0.0,
-      "ts_utc": "2026-12-01 03:47:19",
+      "ts_utc": "2026-12-04 08:21:59",
       "team_stats": {
         "schema": "betfree.pages_team_stats.v1",
         "recent_matches": 5,
@@ -1049,13 +650,13 @@
           "n_matches": 0,
           "gf_avg": null,
           "ga_avg": null,
-          "name": "CE Europa"
+          "name": "Club Olimpia"
         },
         "away": {
           "n_matches": 0,
           "gf_avg": null,
           "ga_avg": null,
-          "name": "Rayo Vallecano"
+          "name": "Sportivo San Lorenzo"
         },
         "match_model_estimate": {
           "label_es": "Heurística del modelo para este encuentro",
@@ -1087,17 +688,17 @@
       }
     },
     {
-      "event_id": 401936401,
-      "local_date_iso": "2026-12-01",
-      "slug": "esp.copa_del_rey",
-      "home_team": "Reus FC Reddis",
-      "away_team": "Racing Santander",
+      "event_id": 401930042,
+      "local_date_iso": "2026-12-04",
+      "slug": "bol.1",
+      "home_team": "Aurora",
+      "away_team": "Independiente Petrolero",
       "p_home": 0.3975,
       "p_draw": 0.2536,
       "p_away": 0.3489,
       "used_ml": false,
       "blend_ml_w": 0.0,
-      "ts_utc": "2026-12-01 03:47:19",
+      "ts_utc": "2026-12-04 08:21:59",
       "team_stats": {
         "schema": "betfree.pages_team_stats.v1",
         "recent_matches": 5,
@@ -1106,13 +707,13 @@
           "n_matches": 0,
           "gf_avg": null,
           "ga_avg": null,
-          "name": "Reus FC Reddis"
+          "name": "Aurora"
         },
         "away": {
           "n_matches": 0,
           "gf_avg": null,
           "ga_avg": null,
-          "name": "Racing Santander"
+          "name": "Independiente Petrolero"
         },
         "match_model_estimate": {
           "label_es": "Heurística del modelo para este encuentro",
@@ -1144,17 +745,17 @@
       }
     },
     {
-      "event_id": 401936406,
-      "local_date_iso": "2026-12-01",
-      "slug": "esp.copa_del_rey",
-      "home_team": "CD Extremadura",
-      "away_team": "Real Betis",
+      "event_id": 401933793,
+      "local_date_iso": "2026-12-04",
+      "slug": "eng.fa",
+      "home_team": "Wimborne Town",
+      "away_team": "Bradford City",
       "p_home": 0.3975,
       "p_draw": 0.2536,
       "p_away": 0.3489,
       "used_ml": false,
       "blend_ml_w": 0.0,
-      "ts_utc": "2026-12-01 03:47:19",
+      "ts_utc": "2026-12-04 08:21:59",
       "team_stats": {
         "schema": "betfree.pages_team_stats.v1",
         "recent_matches": 5,
@@ -1163,13 +764,13 @@
           "n_matches": 0,
           "gf_avg": null,
           "ga_avg": null,
-          "name": "CD Extremadura"
+          "name": "Wimborne Town"
         },
         "away": {
           "n_matches": 0,
           "gf_avg": null,
           "ga_avg": null,
-          "name": "Real Betis"
+          "name": "Bradford City"
         },
         "match_model_estimate": {
           "label_es": "Heurística del modelo para este encuentro",
@@ -1201,17 +802,17 @@
       }
     },
     {
-      "event_id": 401936408,
-      "local_date_iso": "2026-12-01",
-      "slug": "esp.copa_del_rey",
-      "home_team": "FC Cartagena",
-      "away_team": "Elche",
+      "event_id": 401933818,
+      "local_date_iso": "2026-12-04",
+      "slug": "eng.fa",
+      "home_team": "Wycombe Wanderers",
+      "away_team": "Milton Keynes Dons",
       "p_home": 0.3975,
       "p_draw": 0.2536,
       "p_away": 0.3489,
       "used_ml": false,
       "blend_ml_w": 0.0,
-      "ts_utc": "2026-12-01 03:47:19",
+      "ts_utc": "2026-12-04 08:21:59",
       "team_stats": {
         "schema": "betfree.pages_team_stats.v1",
         "recent_matches": 5,
@@ -1220,13 +821,13 @@
           "n_matches": 0,
           "gf_avg": null,
           "ga_avg": null,
-          "name": "FC Cartagena"
+          "name": "Wycombe Wanderers"
         },
         "away": {
           "n_matches": 0,
           "gf_avg": null,
           "ga_avg": null,
-          "name": "Elche"
+          "name": "Milton Keynes Dons"
         },
         "match_model_estimate": {
           "label_es": "Heurística del modelo para este encuentro",
@@ -1240,234 +841,6 @@
           "yellow_cards_total": 4.05,
           "corners_home": 4.8,
           "corners_away": 4.7,
-          "corners_total": 9.5
-        },
-        "h2h": {
-          "schema": "betfree.pages_h2h.v1",
-          "meetings": 0,
-          "competition_filter": null,
-          "record_wdl_home": {
-            "w": 0,
-            "d": 0,
-            "l": 0
-          },
-          "avg_total_goals": null,
-          "recent": [],
-          "note_es": "Sin enfrentamientos previos en este CSV."
-        }
-      }
-    },
-    {
-      "event_id": 401936411,
-      "local_date_iso": "2026-12-01",
-      "slug": "esp.copa_del_rey",
-      "home_team": "Antequera CF",
-      "away_team": "Levante",
-      "p_home": 0.3975,
-      "p_draw": 0.2536,
-      "p_away": 0.3489,
-      "used_ml": false,
-      "blend_ml_w": 0.0,
-      "ts_utc": "2026-12-01 03:47:19",
-      "team_stats": {
-        "schema": "betfree.pages_team_stats.v1",
-        "recent_matches": 5,
-        "hist_competition_hint": null,
-        "home": {
-          "n_matches": 0,
-          "gf_avg": null,
-          "ga_avg": null,
-          "name": "Antequera CF"
-        },
-        "away": {
-          "n_matches": 0,
-          "gf_avg": null,
-          "ga_avg": null,
-          "name": "Levante"
-        },
-        "match_model_estimate": {
-          "label_es": "Heurística del modelo para este encuentro",
-          "p_home": 0.3975,
-          "p_draw": 0.2536,
-          "p_away": 0.3489,
-          "x_goals_home": 1.442,
-          "x_goals_away": 1.335,
-          "yellow_cards_home": 2.1,
-          "yellow_cards_away": 1.95,
-          "yellow_cards_total": 4.05,
-          "corners_home": 4.8,
-          "corners_away": 4.7,
-          "corners_total": 9.5
-        },
-        "h2h": {
-          "schema": "betfree.pages_h2h.v1",
-          "meetings": 0,
-          "competition_filter": null,
-          "record_wdl_home": {
-            "w": 0,
-            "d": 0,
-            "l": 0
-          },
-          "avg_total_goals": null,
-          "recent": [],
-          "note_es": "Sin enfrentamientos previos en este CSV."
-        }
-      }
-    },
-    {
-      "event_id": 401936417,
-      "local_date_iso": "2026-12-01",
-      "slug": "esp.copa_del_rey",
-      "home_team": "Huesca",
-      "away_team": "Girona",
-      "p_home": 0.6454,
-      "p_draw": 0.2086,
-      "p_away": 0.1461,
-      "used_ml": false,
-      "blend_ml_w": 0.0,
-      "ts_utc": "2026-12-01 03:47:19",
-      "team_stats": {
-        "schema": "betfree.pages_team_stats.v1",
-        "recent_matches": 5,
-        "hist_competition_hint": null,
-        "home": {
-          "n_matches": 0,
-          "gf_avg": null,
-          "ga_avg": null,
-          "name": "Huesca"
-        },
-        "away": {
-          "n_matches": 5,
-          "gf_avg": 0.8,
-          "ga_avg": 1.6,
-          "name": "Girona"
-        },
-        "match_model_estimate": {
-          "label_es": "Heurística del modelo para este encuentro",
-          "p_home": 0.6454,
-          "p_draw": 0.2086,
-          "p_away": 0.1461,
-          "x_goals_home": 1.967,
-          "x_goals_away": 0.809,
-          "yellow_cards_home": 2.59,
-          "yellow_cards_away": 1.46,
-          "yellow_cards_total": 4.05,
-          "corners_home": 5.34,
-          "corners_away": 4.16,
-          "corners_total": 9.5
-        },
-        "h2h": {
-          "schema": "betfree.pages_h2h.v1",
-          "meetings": 0,
-          "competition_filter": null,
-          "record_wdl_home": {
-            "w": 0,
-            "d": 0,
-            "l": 0
-          },
-          "avg_total_goals": null,
-          "recent": [],
-          "note_es": "Sin enfrentamientos previos en este CSV."
-        }
-      }
-    },
-    {
-      "event_id": 401936422,
-      "local_date_iso": "2026-12-01",
-      "slug": "esp.copa_del_rey",
-      "home_team": "Ponferradina",
-      "away_team": "FC Andorra",
-      "p_home": 0.3975,
-      "p_draw": 0.2536,
-      "p_away": 0.3489,
-      "used_ml": false,
-      "blend_ml_w": 0.0,
-      "ts_utc": "2026-12-01 03:47:19",
-      "team_stats": {
-        "schema": "betfree.pages_team_stats.v1",
-        "recent_matches": 5,
-        "hist_competition_hint": null,
-        "home": {
-          "n_matches": 0,
-          "gf_avg": null,
-          "ga_avg": null,
-          "name": "Ponferradina"
-        },
-        "away": {
-          "n_matches": 0,
-          "gf_avg": null,
-          "ga_avg": null,
-          "name": "FC Andorra"
-        },
-        "match_model_estimate": {
-          "label_es": "Heurística del modelo para este encuentro",
-          "p_home": 0.3975,
-          "p_draw": 0.2536,
-          "p_away": 0.3489,
-          "x_goals_home": 1.442,
-          "x_goals_away": 1.335,
-          "yellow_cards_home": 2.1,
-          "yellow_cards_away": 1.95,
-          "yellow_cards_total": 4.05,
-          "corners_home": 4.8,
-          "corners_away": 4.7,
-          "corners_total": 9.5
-        },
-        "h2h": {
-          "schema": "betfree.pages_h2h.v1",
-          "meetings": 0,
-          "competition_filter": null,
-          "record_wdl_home": {
-            "w": 0,
-            "d": 0,
-            "l": 0
-          },
-          "avg_total_goals": null,
-          "recent": [],
-          "note_es": "Sin enfrentamientos previos en este CSV."
-        }
-      }
-    },
-    {
-      "event_id": 401936424,
-      "local_date_iso": "2026-12-01",
-      "slug": "esp.copa_del_rey",
-      "home_team": "Albacete",
-      "away_team": "Las Palmas",
-      "p_home": 0.632,
-      "p_draw": 0.2127,
-      "p_away": 0.1552,
-      "used_ml": false,
-      "blend_ml_w": 0.0,
-      "ts_utc": "2026-12-01 03:47:19",
-      "team_stats": {
-        "schema": "betfree.pages_team_stats.v1",
-        "recent_matches": 5,
-        "hist_competition_hint": null,
-        "home": {
-          "n_matches": 0,
-          "gf_avg": null,
-          "ga_avg": null,
-          "name": "Albacete"
-        },
-        "away": {
-          "n_matches": 5,
-          "gf_avg": 0.4,
-          "ga_avg": 1.6,
-          "name": "Las Palmas"
-        },
-        "match_model_estimate": {
-          "label_es": "Heurística del modelo para este encuentro",
-          "p_home": 0.632,
-          "p_draw": 0.2127,
-          "p_away": 0.1552,
-          "x_goals_home": 1.938,
-          "x_goals_away": 0.838,
-          "yellow_cards_home": 2.59,
-          "yellow_cards_away": 1.46,
-          "yellow_cards_total": 4.05,
-          "corners_home": 5.31,
-          "corners_away": 4.19,
           "corners_total": 9.5
         },
         "h2h": {
